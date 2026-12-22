@@ -1,0 +1,25 @@
+{
+  "overall": 0.86,
+  "classes": {
+    "forest": {
+      "adjusted_ha": 78.0,
+      "user_accuracy": 0.9,
+      "producer_accuracy": 0.9230769230769231
+    },
+    "urban": {
+      "adjusted_ha": 22.0,
+      "user_accuracy": 0.7,
+      "producer_accuracy": 0.6363636363636364
+    }
+  },
+  "matrix_ha": {
+    "forest": {
+      "forest": 72.0,
+      "urban": 8.0
+    },
+    "urban": {
+      "forest": 6.0,
+      "urban": 14.0
+    }
+  }
+}

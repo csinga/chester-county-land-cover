@@ -1,0 +1,16 @@
+{
+  "area_ha": {
+    "forest": 80,
+    "urban": 20
+  },
+  "references": {
+    "forest": {
+      "forest": 9,
+      "urban": 1
+    },
+    "urban": {
+      "forest": 3,
+      "urban": 7
+    }
+  }
+}
